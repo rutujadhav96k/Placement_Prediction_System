@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+
+# ML Models
+backend/models/*.pkl
+backend/models/*.joblib
+
+# Database
+backend/database/*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Processed data
+backend/data/processed/
